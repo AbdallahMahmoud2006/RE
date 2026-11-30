@@ -1,0 +1,19 @@
+# AI use log
+
+Course milestone rule: keep a complete log of AI use, in particular for prototype development.
+
+## 30 November 2026 — Cursor agent (Grok)
+
+**Asked for.** Build only the ClinicBook prototype. The requirements are the team spreadsheet `ClinicBook – Requirements R01–R15.xlsx` (R01–R15, features F1–F5). Other team members own the SRS and the rest of the submission.
+
+**What was produced.** `M1/prototype/` (`index.html`, `styles.css`, `app.js`) and the run steps in `README.md`. The prototype is a local browser page with no libraries. Sign-in email and the 15-minute session message are simulated so each requirement can be shown without waiting or a mail server.
+
+**How the spreadsheet was followed.**
+
+- F1: a booking notification on the client’s preferred channel (Email, SMS, or In-app), timed against 3 seconds, plus a message 15 minutes before that client’s own session.
+- F2: a day list of booked and free slots; staff see who booked; a cancellation marks the slot free and shows the update time against 3 seconds.
+- F3: one client per slot, only one slot per client per week, and the book/cancel action is timed against 2 minutes.
+- F4: a client sees their own name, email, university ID, and booking; other clients’ details are hidden; staff see only client name and slot.
+- F5: client and staff sign in with a password, then an email code every time; the sign-in is timed against 2 minutes; five wrong passwords open a screen that says to contact university IT.
+
+**Left for the other members.** The SRS text, the classification notes in the spreadsheet (“pick NFR or C”, “define the notification channels”, “consider swapping one F5 requirement”), team names, and the GitHub submission.
